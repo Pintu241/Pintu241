@@ -1,8 +1,20 @@
-![Premium animated banner](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:172554,100:06B6D4&text=KARTIK&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20%7C%20CLOUD%20%26%20DEVOPS&descSize=13&descAlignY=60)
+
+<!--
+  GitHub Profile README
+  Repository: Pintu241/Pintu241
+-->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+intelligent+applications;Engineering+cloud-native+systems;Turning+ideas+into+production-ready+software" alt="Animated introduction"/>
+# PINTU
+
+### Full-Stack Developer | AI Engineer | Cloud & DevOps
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=500&lines=Building+intelligent+applications;Engineering+cloud-native+systems;Turning+ideas+into+production-ready+software" alt="Animated introduction" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Pintu241-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Pintu241)
+[![AI](https://img.shields.io/badge/FOCUS-AI%20%2B%20CLOUD-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8)](#featured-projects)
+[![Status](https://img.shields.io/badge/STATUS-BUILDING-0F172A?style=for-the-badge&logo=github&logoColor=22C55E)](#current-focus)
 
 </div>
 
@@ -12,7 +24,7 @@
 
 I'm an Information Technology engineering student passionate about building intelligent applications and reliable software systems.
 
-My work spans full-stack development, AI-powered applications, cloud infrastructure, and automated deployment pipelines.
+My work spans the full development lifecycle — from designing user interfaces and developing backend services to automating cloud infrastructure and monitoring deployed applications.
 
 **Think deeply. Build intelligently. Deploy reliably. Keep improving.**
 
@@ -36,7 +48,12 @@ A full-stack application focused on infrastructure automation, containerization,
 - Jenkins CI/CD pipeline
 - Prometheus and Grafana monitoring
 
-![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonaws&logoColor=F59E0B) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8) ![Terraform](https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=A78BFA) ![Jenkins](https://img.shields.io/badge/Jenkins-0F172A?style=flat-square&logo=jenkins&logoColor=F87171)
+![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonaws&logoColor=F59E0B)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8)
+![Terraform](https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=A78BFA)
+![Jenkins](https://img.shields.io/badge/Jenkins-0F172A?style=flat-square&logo=jenkins&logoColor=F87171)
+
+---
 
 ### 🤖 AI Investment Research Agent
 
@@ -49,7 +66,12 @@ An AI application that generates structured investment research insights through
 - LangChain and LangGraph
 - MongoDB and containerized deployment
 
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8) ![Gemini](https://img.shields.io/badge/Gemini_AI-0F172A?style=flat-square&logo=googlegemini&logoColor=A78BFA) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=4ADE80)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-0F172A?style=flat-square&logo=googlegemini&logoColor=A78BFA)
+![LangChain](https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=chainlink&logoColor=4ADE80)
+![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=4ADE80)
+
+---
 
 ### 🎯 PrepAI
 
@@ -62,7 +84,11 @@ A learning platform designed to help students prepare for technical interviews.
 - DSA explanations and coding practice
 - Daily preparation planner
 
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=4ADE80) ![AI](https://img.shields.io/badge/AI-0F172A?style=flat-square&logo=googlegemini&logoColor=A78BFA)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=4ADE80)
+![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=4ADE80)
+
+---
 
 ### 🌾 Kisan Vision 360
 
@@ -74,7 +100,8 @@ An agricultural technology project focused on making intelligent farming assista
 - Smart agricultural information
 - Modern responsive interface
 
-![AI](https://img.shields.io/badge/AI-0F172A?style=flat-square&logo=googlegemini&logoColor=A78BFA) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![AI](https://img.shields.io/badge/AI-0F172A?style=flat-square&logo=googlegemini&logoColor=A78BFA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
 ---
 
@@ -116,11 +143,15 @@ An agricultural technology project focused on making intelligent farming assista
 
 ## 04 — GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pintu241&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pintu241&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1)
+<img src="https://github-readme-stats.vercel.app/api?username=Pintu241&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&include_all_commits=true" alt="GitHub statistics" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Pintu241&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pintu241&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" alt="Top programming languages" />
+
+<img src="https://streak-stats.demolab.com?user=Pintu241&hide_border=true&background=020617&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub contribution streak" />
+
+</div>
 
 ---
 
@@ -139,11 +170,11 @@ An agricultural technology project focused on making intelligent farming assista
 
 Open to meaningful collaborations, interesting engineering challenges, and opportunities to create impactful software.
 
+<div align="center">
+
 [![GitHub](https://img.shields.io/badge/Explore_My_Work-020617?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Pintu241)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:172554,100:020617&height=120&section=footer)
-
-<div align="center">
 
 *BUILD WITH PURPOSE · LEARN CONTINUOUSLY · SHIP BETTER SOFTWARE*
 
